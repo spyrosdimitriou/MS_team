@@ -16,7 +16,12 @@ Type your username and password and click "Sign in". Usernames are not case-sens
 Accounts you can use to try the program:
 - Administrator:  username  admin     password  admin123
 - Teacher:        username  Evgenia   password  evgenia123
-- Students: ask the administrator for your password.
+- Students:       username  spyridon  password  spyridon123
+                  username  melina    password  melina123
+                  username  Adam      password  adam123
+                  username  Stavros   password  stavros123
+Every password is the username in small letters followed by 123.
+New students get their password from the administrator.
 
 Forgot your password? Click "Forgot your password?" on the sign-in window and type your username.
 The administrator sees your request on the Dashboard and sets a new password for you.
